@@ -7,10 +7,10 @@
 let
   imageConfig = {
     imageName = "docker.io/homeassistant/home-assistant";
-    imageDigest = "sha256:a1bc133af84ee6505fe2c266d9805b7c75b780dfdc188edfee3b11e8f3cd8efe";
-    hash = "sha256-WnbhhNOUpkHWlwxQ55EQp8qaQRnXoHYx2Y7bjLwbpd8=";
+    imageDigest = "sha256:24e541ddae5818bf8eb27898b9ba00d0c344a655aa5097e9e9bd4b19356be847";
+    hash = "sha256-Q1ecR27YZW9xIS7ir8RpVqiJwUbgAaXsJLICngHmhpY=";
     finalImageName = "docker.io/homeassistant/home-assistant";
-    finalImageTag = "2026.9.2";
+    finalImageTag = "2026.11.3";
   };
   image = pkgs.dockerTools.pullImage imageConfig // {
     arch = "amd64";

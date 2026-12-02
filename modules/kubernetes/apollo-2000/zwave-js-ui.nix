@@ -7,10 +7,10 @@
 let
   imageConfig = {
     imageName = "docker.io/zwavejs/zwave-js-ui";
-    imageDigest = "sha256:944d39fe22d8985ddcbef0849cd22984b8340448f742195821cc34f7a9ca1bb4";
-    hash = "sha256-UdpeBybR14AP8Tx8QM4PGJMIljkWQwM9q0DZIIYW0qc=";
+    imageDigest = "sha256:c4c3e29af722a16cfd36fae01df83083fffa47e41c17236fa55ea257d6d3f3ec";
+    hash = "sha256-KkF6ITl02v34yZ3QXUg52qaSWlSC36MJwTgObZ6KPs0=";
     finalImageName = "docker.io/zwavejs/zwave-js-ui";
-    finalImageTag = "11.19.1";
+    finalImageTag = "11.27.1";
   };
   image = pkgs.dockerTools.pullImage imageConfig // {
     arch = "amd64";
